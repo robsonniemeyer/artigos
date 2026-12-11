@@ -1,4 +1,4 @@
-# O Limiar
+# O LIMIAR
 
 *Percepção, integridade e os limites do saber*
 
