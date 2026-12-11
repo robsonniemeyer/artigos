@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Artigos
+  structure:
+    - type: space
+      key: artigos
+      title: Artigos
+      path: artigos
+      default: true
+      content:
+        directory: /
