@@ -30,6 +30,8 @@ A mariposa não erra ao buscar a luz. Sua bússola foi feita para o céu. O que 
 
 Nossa necessidade de segurança é tão antiga e tão legítima quanto aquela bússola. Foi ela que nos levou a proteger os filhos, erguer abrigos, cuidar dos que amamos. Mas sempre haverá quem acenda uma lâmpada perto o bastante para ocupar o lugar do céu: uma voz que promete chão firme, uma estrutura que se oferece como centro, um nome que se apresenta como se fosse a própria realidade. Gerações inteiras passam a vida girando em torno de lâmpadas, discutindo qual delas merece ocupar o centro — e chamam essa discussão de política. Raramente alguém pergunta se alguma lâmpada deveria ocupar o lugar do céu.
 
+Há uma segunda bússola, tão antiga quanto a primeira, que aponta para o lado oposto. Além do apego ao conhecido, trazemos um impulso de explorar: é ele que faz a criança abrir todas as gavetas, o viajante subir a próxima colina, o cientista duvidar do que todos dão por certo. É com ele que a vida renova o que o tempo desgasta. Também esse impulso pode ser capturado. Quem deseja domínio aprendeu há muito tempo a oferecer novidade domesticada: um escândalo por semana, um inimigo novo a cada estação, um espetáculo que nunca termina — tudo em movimento, nada em transformação. Um poeta romano deu nome a isso há quase dois mil anos: pão e circo. A lâmpada ocupa o lugar do céu; o espetáculo, o do horizonte. E o impulso que deveria nos levar para fora do círculo passa a ser gasto dentro dele.
+
 A linguagem participa dessa substituição. O presente — o vento no rosto, o calor na pele, o peso de um silêncio, aquilo que um olhar diz antes de qualquer palavra — é sempre mais denso do que tudo o que conseguimos dizer sobre ele. As palavras chegam depois, e chegam reduzidas: são mapas traçados às pressas sobre um território que não cabe neles. São mapas preciosos; sem eles, não nos entenderíamos. Mas, quando esquecemos que são mapas, passamos a tomar nomes, cargos, fronteiras e bandeiras como se fossem a matéria do mundo. O rio não sabe o nome do país que atravessa. A montanha ignora a bandeira que lhe cravaram no cume. Antes de pertencermos a qualquer nome, pertencemos ao céu sem dono, à terra que nos sustenta e à luz que nos aquece sem que a vejamos.
 
 Por isso, a pergunta que atravessa estas páginas é simples de formular e difícil de suportar: **o que fazemos quando o mapa termina — e o que essa escolha revela sobre o poder que nos julgamos autorizados a exercer sobre os outros?**
@@ -180,6 +182,7 @@ Esse passo acontece depois, a sós, no escuro onde as sementes trabalham.
 
 - Luz solar: na superfície da Terra, cerca de 52% a 55% da energia da luz do sol está no infravermelho e de 3% a 5% no ultravioleta, faixas que o olho humano não registra ([Wikipedia, «Sunlight»](https://en.wikipedia.org/wiki/Sunlight)).
 - Mariposas: Samuel T. Fabian et al., «Why flying insects gather at artificial light», *Nature Communications*, vol. 15, art. 689, 2024 ([artigo](https://pmc.ncbi.nlm.nih.gov/articles/PMC10827719)).
+- Pão e circo: Juvenal, *Sátiras*, X, 81.
 - Variedade: W. Ross Ashby, *An Introduction to Cybernetics*, 1956.
 - Meribá: Rashi (comentário a Números 20:12), Maimônides (*Oito Capítulos*, cap. 4) e Rabeinu Chananel, citado por Nachmanides, formulam as três leituras clássicas da falta de Moisés.
 - As passagens bíblicas aparecem em tradução livre.
